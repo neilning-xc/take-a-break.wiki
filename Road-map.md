@@ -2,6 +2,7 @@
 
 ### Features
 - [x] Support multiple displays
+- [ ] Skip schedule when exclude program running
 - [ ] Show custom message
 - [ ] Allow custom overlay theme
 
